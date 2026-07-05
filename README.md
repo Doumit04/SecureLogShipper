@@ -116,7 +116,7 @@ Decrypted log: [2026-07-05 08:12:03] ALERT: Telnet Connection Detected | Severit
 
 ## Author
 
-Tony Doumit — built as part of a self-directed cybersecurity portfolio project, extending prior work on SIEM ([LogSentry](https://github.com/Doumit04)) and NIDS ([NetWatchman](https://github.com/Doumit04/netwatchman)) tools.
+Tony Doumit — built as part of a self-directed cybersecurity portfolio project, extending prior work on SIEM ([LogSentry]([https://github.com/Doumit04](https://github.com/Doumit04/LogSentry.git))) and NIDS ([NetWatchman](https://github.com/Doumit04/netwatchman)) tools.
 
 ## License
 
