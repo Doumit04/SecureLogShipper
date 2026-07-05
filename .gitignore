@@ -1,0 +1,4 @@
+bin/
+obj/
+*.pem
+received_logs.txt
